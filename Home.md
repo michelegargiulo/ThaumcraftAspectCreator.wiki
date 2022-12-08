@@ -30,11 +30,11 @@ Each line should be in the format <name>;<color>;<aspect1>;<aspect2>
 <aspect2>: The second ingredient aspect. Should not be null
 
 ## An example config file
-`
+```
 S:"Custom Aspects" <
     tempestas;0x4C2773;volatus;aqua
 >
-`
+```
 ###NOTE:
 The string parser ignores tabs, so you can improve the readability of your configs.
 
@@ -42,19 +42,19 @@ The string parser ignores tabs, so you can improve the readability of your confi
 The Custom Aspects will be added in the same order as they are defined in the configs.
 The Custom Aspect is registered as soon as it is correctly parsed.
 This means that you can create a Custom Aspect that is composed of previously-defined Custom Aspects
-`
+```
 S:"Custom Aspects" <
     electricae;		0xF5FA51;	potentia;	motus
     fulgur;		0xFDFF89;	electricae;	aer
     tempestas;		0x4C2773;	aqua;		fulgur
 >
-`
+```
 
 ## Custom Aspects Image Files
 This is why you need Resource Loader. Resource Loader loads all the files inside your <minecraft instance>/resources folder. Thaumcraft Aspect Creator will use the textures insides the <minecraft instance>/resources/thaumcraftaspectcreator/textures folder.
 At each Custom Aspect will be assigned the image <aspect name>.png in the above-mentioned path
 For the example above, your minecraft instance should look something like:
-`
+```
 <minecraft instance folder>
   resources
     thaumcraftaspectcreator
@@ -62,7 +62,7 @@ For the example above, your minecraft instance should look something like:
         electricae.png
         fulgur.png
         tempestas.png
-`
+```
 
 ## Image Style
 You can download Images as .png in Thaumcraft Style for free at https://game-icons.net/
@@ -77,14 +77,14 @@ Just add an xx_yy.lang file in <minecraft instance>/resources/minecraft/lang fol
 xx_yy.lang is the localization file for the language you're localizing.
 For US English, it is en_us.lang
 Open the lang file with your preferred text editor and append the line
-`tc.aspect.<aspect name>=Aspect Description`
+```tc.aspect.<aspect name>=Aspect Description```
 
 For the above example, it would be:
-`
+```
 tc.aspect.electricae'=Electricity
 tc.aspect.fulgur'=Lightning, Bolt
 tc.aspect.tempestas'=Storm, Turbolence
-`
+```
 
 
 # Some final notes
