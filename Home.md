@@ -94,14 +94,14 @@ This mod relies on the existing functionality of CraftTweaker and Modtweaker to 
 ## Overwriting existing aspects
 The setAspects function will overwrite the aspects of an IItemStack to have the ones you specify as the function parameters.
 Take for example the GoldIngot. In Vanilla Thaumcraft, it has 10 Metallum and 5 Desiderium.
-If you want to set aspect of the Gold Ingot to, say for example a custom aspect named Fulgur, write
+To add a custom aspect, such as Fulgur, with amount 5 to the gold ingot, write:
 ```
-<minecraft:gold_ingot>.setAspects(<aspect:fulgur>);
+<minecraft:gold_ingot>.setAspects(<aspect:fulgur> * 5);
 ```
 
 ## Appending the aspects
 As of version 1.1.0, it is not possible to append new aspects to the existing ones. It is required to use the setAspects function and passing the existing aspects of the item along with the new ones.
-If we want to add 5 Fulgur to the existing 10 Metallum and 5 Desiderium, then write
+If we want to add 5 Fulgur to the existing 10 Metallum and 5 Desiderium, then write:
 ```
 <minecraft:gold_ingot>.setAspects(<aspect:metallum> * 10, <aspect:desiderium> * 5, <aspect:fulgur> * 5);
 ```
