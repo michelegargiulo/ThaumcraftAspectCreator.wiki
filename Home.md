@@ -8,7 +8,7 @@ It is a really simple process.
 ## Dependencies
 First things first, this mod requires Minecraft 1.12, Minecraft Forge 14.23.5.2860 and Thaumcraft BETA 26.
 It is highly recommended to install Thaumic JEI to have all the registered Thaumcraft Aspect in JEI (Just Enough Items) or HEI (Had Enough Items).
-CraftTweaker and Modtweaker are also required to add any of the new aspects to any item. See this page to [add aspects to items](https://docs.blamejared.com/1.12/en/Mods/Modtweaker/Thaumcraft/Aspects/Item_Aspects).
+
 
 # Requirements
 There are no hard requirements, but for a better results you should at least provide one .png file for each aspect you add and a localized language string for the language you use in Minecraft. To load them both into Minecraft, a mod like Resource Loader is required. More details on that later.
@@ -86,6 +86,21 @@ tc.aspect.electricae'=Electricity
 tc.aspect.fulgur'=Lightning, Bolt
 tc.aspect.tempestas'=Storm, Turbolence
 ```
+
+
+# Adding the new aspects to Items
+This mod relies on the existing functionality of CraftTweaker and Modtweaker to add any of the new aspects to any item. See this page to [add aspects to items](https://docs.blamejared.com/1.12/en/Mods/Modtweaker/Thaumcraft/Aspects/Item_Aspects) for more details.
+
+## Overwriting existing aspects
+The setAspects function will overwrite the aspects of an IItemStack to have the ones you specify as the function parameters.
+Take for example the GoldIngot. In Vanilla Thaumcraft, it has 10 Metallum and 5 Desiderium.
+If you want to set aspect of the Gold Ingot to, say for example a custom aspect named Fulgur, write
+```<minecraft:gold_ingot>.setAspects(<aspect:fulgur>);```
+
+## Appending the aspects
+As of version 1.1.0, it is not possible to append new aspects to the existing ones. It is required to use the setAspects function and passing the existing aspects of the item along with the new ones.
+If we want to add 5 Fulgur to the existing 10 Metallum and 5 Desiderium, then write
+```<minecraft:gold_ingot>.setAspects(<aspect:metallum> * 10, <aspect:desiderium> * 5, <aspect:fulgur> * 5);```
 
 
 # Some final notes
