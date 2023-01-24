@@ -8,7 +8,7 @@ It is a really simple process.
 ## Dependencies
 First things first, this mod requires Minecraft 1.12, Minecraft Forge 14.23.5.2860 and Thaumcraft BETA 26.
 It is highly recommended to install Thaumic JEI to have all the registered Thaumcraft Aspect in JEI (Just Enough Items) or HEI (Had Enough Items).
-CraftTweaker and Modtweaker are also required to add any of the new aspects to any item. See this page to [add aspects to items](https://docs.blamejared.com/1.12/ru/Mods/Modtweaker/Thaumcraft/Aspects/Item_Aspects).
+CraftTweaker and Modtweaker are also required to add any of the new aspects to any item. See this page to [add aspects to items](https://docs.blamejared.com/1.12/en/Mods/Modtweaker/Thaumcraft/Aspects/Item_Aspects).
 
 # Requirements
 There are no hard requirements, but for a better results you should at least provide one .png file for each aspect you add and a localized language string for the language you use in Minecraft. To load them both into Minecraft, a mod like Resource Loader is required. More details on that later.
