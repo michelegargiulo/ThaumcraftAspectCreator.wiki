@@ -82,9 +82,9 @@ Open the lang file with your preferred text editor and append the line
 
 For the above example, it would be:
 ```
-tc.aspect.electricae'=Electricity
-tc.aspect.fulgur'=Lightning, Bolt
-tc.aspect.tempestas'=Storm, Turbolence
+tc.aspect.electricae=Electricity
+tc.aspect.fulgur=Lightning, Bolt
+tc.aspect.tempestas=Storm, Turbolence
 ```
 
 
